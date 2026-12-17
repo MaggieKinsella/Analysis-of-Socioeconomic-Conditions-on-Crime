@@ -46,15 +46,18 @@ How are socioeconomic conditions, demographic characteristics, and law-enforceme
 - `lmtest`
 - `car`
 
-## Data Sources
+## Data Source & Attribution
 
-The assembled workbook draws on:
+This analysis uses a compiled city-level dataset (`US City Crime Data Apllied Stats Version(BaselineData).csv`, covering 2005–2024 across U.S. cities, including offense breakdowns, demographic/labor-force indicators, police/law-enforcement counts, and commuting/transport variables).
 
-- [FBI Crime Data Explorer / Uniform Crime Reporting](https://cde.ucr.cjis.gov/)
-- [U.S. Census Bureau American Community Survey](https://www.census.gov/programs-surveys/acs)
-- [U.S. Census Bureau Data Portal](https://data.census.gov/)
+- **Dataset Compilation & Access:** Compiled for this project by a research/project collaborator Maxime Holletschek. To respect data-sharing permissions and licensing terms, the raw compiled CSV is **not** hosted in this repository.
 
-The dataset used in this project was independently compiled and prepared by my project partner using information from multiple sources. It contains city-level data on socioeconomic conditions, demographics, law-enforcement presence, and violent-crime arrest rates, created specifically for this analysis.
+- **Underlying Sources:** Underlying city crime, policing, and demographic/economic figures reflect standard public U.S. sources.
+  - [FBI Crime Data Explorer / Uniform Crime Reporting](https://cde.ucr.cjis.gov/)
+  - [U.S. Census Bureau American Community Survey](https://www.census.gov/programs-surveys/acs)
+  - [U.S. Census Bureau Data Portal](https://data.census.gov/)
+
+> *Note: Because this is observational city-level data compiled from external sources, arrest and reporting counts reflect recorded incidents and agency reporting rather than true crime incidence.*
 
 ## Limitations
 
