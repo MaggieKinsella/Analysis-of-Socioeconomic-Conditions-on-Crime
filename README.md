@@ -71,6 +71,8 @@ Analysis-of-Socioeconomic-Conditions-on-Crime/
 │   ├── avg crime rate.png
 │   ├── corr matrix.png
 │   └── residual plots.png
+├── .gitignore
 ├── Analysis_on_Crime_Rates.ipynb
-└── README.md
+├── README.md
+└── requirements.txt
 ```
